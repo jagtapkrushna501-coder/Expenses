@@ -1,0 +1,26 @@
+
+.box{
+   box-shadow: 0px 0px 25px 10px rgba(187, 41, 41, 0.4);
+}
+
+ ul {
+  background-color: #f4A300;
+  display: flex;             /* Removed quotes */
+  flex-direction: row;
+  justify-content: space-around; /* Removed quotes */
+  align-items: center;       /* Removed quotes */
+  height: 4rem;              /* Removed quotes */
+  margin: 0;                 /* Resets default browser spacing */
+  padding: 0;
+  
+}
+
+ul li {
+  list-style: none;
+  color: black;
+font-family: cursive;
+  font-weight: bold;
+  font-size: x-large;
+
+}
+

@@ -1,0 +1,147 @@
+/* Container styling */
+.expense-container {
+  max-width: 1000px;
+  margin: 40px auto;
+  padding: 24px;
+  background-color: #c13535;
+  border-radius: 16px;
+  box-shadow: 0 10px 25px rgba(0, 0, 0, 0.05);
+  font-family: 'Inter', -apple-system, sans-serif;
+}
+
+.expense-container h2 {
+  color: #1e293b;
+  font-size: 24px;
+  font-weight: 700;
+  margin-bottom: 32px;
+  text-align: left;
+  border-bottom: 2px solid #f1f5f9;
+  padding-bottom: 16px;
+}
+
+/* Header Row (Optional: If you want to add titles above columns) */
+.info {
+  display: grid;
+  grid-template-columns: 1.2fr 2fr 1fr 1fr 1.5fr; /* Structured columns */
+  align-items: center;
+  padding: 16px;
+  margin-bottom: 12px;
+  background-color: #fff;
+  border: 1px solid #e2e8f0;
+  border-radius: 12px;
+  transition: all 0.2s ease;
+}
+
+.info:hover {
+  border-color: #38bdf8;
+  box-shadow: 0 4px 12px rgba(0, 0, 0, 0.05);
+  transform: translateY(-1px);
+}
+
+/* Date Column */
+.info h4:first-child {
+  color: #64748b;
+  font-size: 0.9rem;
+  font-weight: 500;
+  margin: 0;
+}
+
+/* Name Column */
+.info h4:nth-child(2) {
+  color: #1e293b;
+  font-size: 1rem;
+  font-weight: 600;
+  margin: 0;
+}
+
+/* Amount Column */
+.amount-tag {
+  color: #0f172a;
+  font-weight: 700;
+  margin: 0;
+  font-size: 1rem;
+}
+
+/* Category Badge */
+.category-badge {
+  display: inline-block;
+  background-color: #f1f5f9;
+  color: #475569;
+  padding: 4px 12px;
+  border-radius: 20px;
+  font-size: 0.75rem;
+  font-weight: 600;
+  text-transform: uppercase;
+  letter-spacing: 0.025em;
+  text-align: center;
+  width: fit-content;
+}
+
+/* Button Group Alignment */
+.btn-group {
+  display: flex;
+  justify-content: flex-end;
+  gap: 12px;
+}
+
+/* Button Styling */
+.btn-edit, .btn-delete {
+  padding: 8px 16px;
+  border-radius: 8px;
+  font-size: 0.875rem;
+  font-weight: 600;
+  cursor: pointer;
+  transition: all 0.2s;
+  border: none;
+}
+
+.btn-edit {
+  background-color: #f0f9ff;
+  color: #0369a1;
+}
+
+.btn-edit:hover {
+  background-color: #0369a1;
+  color: #ffffff;
+}
+
+.btn-delete {
+  background-color: #fff1f2;
+  color: #be123c;
+}
+
+.btn-delete:hover {
+  background-color: #be123c;
+  color: #ffffff;
+}
+
+/* Responsive adjustments */
+@media (max-width: 768px) {
+  .info {
+    grid-template-columns: 1fr 1fr;
+    gap: 16px;
+  }
+  
+  .btn-group {
+    grid-column: span 2;
+    justify-content: center;
+    border-top: 1px solid #f1f5f9;
+    padding-top: 12px;
+  }
+}
+
+.home{
+max-width: 100%;
+height: 90vh;
+margin: auto;
+padding: 40px;
+font-family: sans-serif;
+background-color: antiquewhite;
+/* border-radius: 50px; */
+background-image: linear-gradient(rgba(0, 0, 0, 0.5), rgba(0, 0, 0, 0.5)), 
+                      url('https://png.pngtree.com/thumb_back/fh260/background/20240801/pngtree-falling-money-abstract-background-for-finance-and-success-image_16123416.jpg');
+}
+
+
+
+/*style={{ maxWidth: '900px', margin: 'auto', padding: '40px', fontFamily: 'sans-serif' }} */
